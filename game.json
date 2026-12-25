@@ -1,0 +1,13 @@
+{
+  "repo": "AmazingSpidermaniOS",
+  "revision": "a5450cf62fa137a71806fe717af1e30cc1c519ab",
+  "title": "The Amazing Spider-Man",
+  "disc": "1",
+  "media": "63461509",
+  "files": [
+    {
+      "path": "default.xex",
+      "sha256": "7b10cddd19ea8ceb923581dddc9642bbf1c3c76301d34144d61851dc8ab4edf2"
+    }
+  ]
+}
